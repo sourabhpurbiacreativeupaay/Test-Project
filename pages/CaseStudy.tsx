@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
-import { projects } from './Work';
+import { projects } from './Work.tsx';
 
 const caseStudyData: Record<string, any> = {
   'pulse-health': {
