@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Creative Upaay",
+  "description": "A premium, conversion-focused creative agency website for startups, featuring clean UI/UX and professional branding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
